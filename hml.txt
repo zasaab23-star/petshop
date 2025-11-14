@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pet Shop NYC</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            background: #fafafa;
+            color: #333;
+        }
+
+        header {
+            background: url('https://images.unsplash.com/photo-1558944351-bf31d76a1f4c?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+            color: white;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 20px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            background: #ff7a00;
+            color: white;
+            border-radius: 5px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #e56d00;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2.2rem;
+        }
+
+        /* Grid Layouts */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card img {
+            width: 80px;
+            margin-bottom: 15px;
+        }
+
+        /* Testimonials */
+        .testimonial {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        /* Contact Form */
+        form {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: auto;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        form button {
+            width: 100%;
+            padding: 14px;
+            background: #ff7a00;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        form button:hover {
+            background: #e56d00;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: white;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO SECTION -->
+    <header>
+        <div>
+            <h1>Pet Shop NYC</h1>
+            <p>Your trusted pet store for quality products, expert grooming, and friendly care in the heart of New York City.</p>
+            <a href="#services" class="btn">Explore Services</a>
+        </div>
+    </header>
+
+    <!-- SERVICES SECTION -->
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://cdn-icons-png.flaticon.com/512/194/194279.png" alt="">
+                <h3>Pet Grooming</h3>
+                <p>Gentle, safe grooming for dogs and cats to keep them clean, stylish, and happy.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="">
+                <h3>Pet Training</h3>
+                <p>Professional dog training programs for behavior, obedience, and social skills.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="">
+                <h3>Pet Daycare</h3>
+                <p>Safe, supervised daycare where pets can socialize, play, and relax.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section id="products">
+        <h2>Popular Products</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Organic Dog Treats</h3>
+                <p>Healthy, natural treats your pets will love. Packed with nutrition.</p>
+            </div>
+
+            <div class="card">
+                <h3>Interactive Toys</h3>
+                <p>Durable toys designed to keep your pets active, engaged, and entertained.</p>
+            </div>
+
+            <div class="card">
+                <h3>Pet Care Essentials</h3>
+                <p>Shampoos, supplements, grooming tools, and wellness products.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section id="testimonials">
+        <h2>What Our Customers Say</h2>
+        <div class="grid">
+            <div class="testimonial">
+                <p>"Best grooming experience in NYC! My dog always comes home happy and clean."</p>
+                <strong>— Sarah L.</strong>
+            </div>
+
+            <div class="testimonial">
+                <p>"Great product selection and super friendly staff. My go-to pet shop!"</p>
+                <strong>— Mark R.</strong>
+            </div>
+
+            <div class="testimonial">
+                <p>"My cat loves their grain-free food options. Highly recommended!"</p>
+                <strong>— Chloe A.</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <h2>Get in Touch</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Pet Shop NYC — All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
